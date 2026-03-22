@@ -1,0 +1,21 @@
+# Apache Kafka Python client (Python 3.13 compatible fork)
+kafka-python-ng==2.2.2
+
+# File system event monitoring
+watchdog==4.0.0
+
+# Databricks SQL Connector (Python 3.13 compatible fork)
+databricks-sql-connector
+
+python-dotenv
+
+pyarrow
+databricks-sql-connector[pyarrow]
+
+databricks-vectorsearch
+
+langchain-text-splitters
+
+bs4
+
+openai

@@ -1,0 +1,2 @@
+# This file ensures the webpages/ directory is tracked in git
+# HTML files in this directory are ignored (see .gitignore)
